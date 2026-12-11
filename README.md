@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0a1f44&height=200&section=header&text=Dulan%20Nethsara&fontSize=50&fontColor=fff3b0&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Colombo%2C%20Sri%20Lanka&descSize=16&descColor=fff3b0&descAlignY=58" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FFF3B0&center=true&vCenter=true&width=500&lines=Final+year+BSc+Software+Engineering;Flutter+%7C+React+%7C+FastAPI;Building+cool+stuff+every+day" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0a1f44&height=200&section=header&text=Dulan%20Nethsara&fontSize=50&fontColor=fff3b0&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Colombo%2C%20Sri%20Lanka&descSize=16&descColor=fff3b0&descAlignY=58" width="100%" />
 
 </div>
 
-## 👋 About me
+## About
 
-I'm Dulan, a final year Software Engineering student at NSBM Green University. I build mobile apps, web apps and APIs, and I'm working on my final year project right now.
+I'm Dulan, a software engineer based in Colombo, Sri Lanka. I build mobile apps, web apps and APIs.
 
-## 🛠️ Tech stack
+## Project map
+
+<img src="./map.svg" width="100%" alt="Map of my projects" />
+
+## Tech stack
 
 <div align="center">
 
@@ -18,7 +20,7 @@ I'm Dulan, a final year Software Engineering student at NSBM Green University. I
 
 </div>
 
-## 🚀 Projects
+## Projects
 
 | Project | What it is |
 |---|---|
@@ -26,7 +28,7 @@ I'm Dulan, a final year Software Engineering student at NSBM Green University. I
 | [scent-discovery](https://github.com/ApexDN/scent-discovery) | Fragrance discovery storefront with a scent quiz, themed sample sets and Stripe-ready checkout |
 | [Full-Stack](https://github.com/ApexDN/Full-Stack) | Full-stack practice projects |
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -37,11 +39,7 @@ I'm Dulan, a final year Software Engineering student at NSBM Green University. I
 
 </div>
 
-## 📫 Find me
-
 <div align="center">
-
-<a href="https://github.com/ApexDN"><img src="https://img.shields.io/badge/GitHub-ApexDN-0a1f44?style=for-the-badge&logo=github&logoColor=fff3b0" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0a1f44&height=100&section=footer" width="100%" />
 
