@@ -1,28 +1,48 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=apexdn"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=apexdn&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155321720%3Fv%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=apexdn&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155321720%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Dulan Nethsara's projects" />
-</picture></a>
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=apexdn&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=apexdn&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0a1f44&height=200&section=header&text=Dulan%20Nethsara&fontSize=50&fontColor=fff3b0&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Colombo%2C%20Sri%20Lanka&descSize=16&descColor=fff3b0&descAlignY=58" width="100%" />
 
-<a href="https://github.com/apexdn">GitHub</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FFF3B0&center=true&vCenter=true&width=500&lines=Final+year+BSc+Software+Engineering;Flutter+%7C+React+%7C+FastAPI;Building+cool+stuff+every+day" alt="Typing SVG" />
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=apexdn&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=apexdn&mode=dark&v=2026-11-11" width="100%" alt="About Dulan Nethsara: Meta Squad Admin" />
-</picture>
+</div>
 
-### Up close
+## 👋 About me
 
-<a href="https://github.com/ApexDN/ApexDN"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=apexdn&i=0&r=ApexDN&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=apexdn&i=0&r=ApexDN&mode=dark&v=2026-11-11" width="49%" alt="ApexDN: " /></picture></a> <a href="https://github.com/ApexDN/gestureboard"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=apexdn&i=1&r=gestureboard&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=apexdn&i=1&r=gestureboard&mode=dark&v=2026-11-11" width="49%" alt="gestureboard: Draw in the air. Real-time hand tracking, air-drawing canvas and gesture-driven slide deck - 100% in the browser." /></picture></a>
-<a href="https://github.com/ApexDN/Full-Stack"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=apexdn&i=2&r=Full-Stack&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=apexdn&i=2&r=Full-Stack&mode=dark&v=2026-11-11" width="49%" alt="Full-Stack: " /></picture></a> <a href="https://github.com/ApexDN/scent-discovery"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=apexdn&i=3&r=scent-discovery&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=apexdn&i=3&r=scent-discovery&mode=dark&v=2026-11-11" width="49%" alt="scent-discovery: Fragrance discovery storefront with a scent quiz, themed 3-piece sample sets, and Stripe-ready checkout." /></picture></a>
+I'm Dulan, a final year Software Engineering student at NSBM Green University. I build mobile apps, web apps and APIs, and I'm working on my final year project right now.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=apexdn&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=apexdn&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+## 🛠️ Tech stack
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=apexdn">GitSkins</a></sub>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,react,vite,nodejs,python,fastapi,cs,docker,github,git,vscode&theme=dark" />
+
+</div>
+
+## 🚀 Projects
+
+| Project | What it is |
+|---|---|
+| [gestureboard](https://github.com/ApexDN/gestureboard) | Draw in the air. Real-time hand tracking, air-drawing canvas and gesture-driven slide deck, 100% in the browser |
+| [scent-discovery](https://github.com/ApexDN/scent-discovery) | Fragrance discovery storefront with a scent quiz, themed sample sets and Stripe-ready checkout |
+| [Full-Stack](https://github.com/ApexDN/Full-Stack) | Full-stack practice projects |
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ApexDN&show_icons=true&hide_border=true&bg_color=0a1f44&title_color=fff3b0&text_color=e8e8e8&icon_color=fff3b0&ring_color=fff3b0" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ApexDN&layout=compact&hide_border=true&bg_color=0a1f44&title_color=fff3b0&text_color=e8e8e8" />
+
+<img src="https://streak-stats.demolab.com?user=ApexDN&hide_border=true&background=0a1f44&ring=fff3b0&fire=fff3b0&currStreakNum=fff3b0&sideNums=fff3b0&currStreakLabel=fff3b0&sideLabels=e8e8e8&dates=e8e8e8" />
+
+</div>
+
+## 📫 Find me
+
+<div align="center">
+
+<a href="https://github.com/ApexDN"><img src="https://img.shields.io/badge/GitHub-ApexDN-0a1f44?style=for-the-badge&logo=github&logoColor=fff3b0" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0a1f44&height=100&section=footer" width="100%" />
+
+</div>
