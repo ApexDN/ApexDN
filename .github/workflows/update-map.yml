@@ -2,7 +2,7 @@ name: Update project map
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # every day at 03:00 UTC
+    - cron: "0 * * * *"   # every hour (UTC) so new repos/work show up automatically
   workflow_dispatch:       # lets you run it by hand from the Actions tab
   push:
     paths:
