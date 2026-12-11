@@ -18,7 +18,7 @@ I'm Dulan, a software engineer based in Colombo, Sri Lanka. I build mobile apps,
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,react,vite,nodejs,python,fastapi,cs,docker,github,git,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,react,vite,js,ts,html,css,tailwind,nodejs,python,fastapi,cs,docker,postgres,postman,git,github,linux,vscode,figma&theme=dark&perline=11" />
 
 </div>
 
