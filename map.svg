@@ -35,7 +35,7 @@
     </g>
     <circle class="node" r="7"><animate attributeName="r" values="7;8.5;7" dur="2.5s" begin="0.0s" repeatCount="indefinite"/></circle>
   </g>
-  <text class="label" x="576" y="103">gestureboard</text>
+  <text class="label" x="576" y="103">daily-command-c…</text>
   <g transform="translate(755,130)">
     <circle class="ring" r="7" style="animation-delay:0.6s"/>
     <circle r="16" fill="none" stroke="#fff3b0" stroke-opacity="0.35" stroke-dasharray="3 5">
@@ -46,7 +46,7 @@
     </g>
     <circle class="node" r="7"><animate attributeName="r" values="7;8.5;7" dur="2.5s" begin="0.6s" repeatCount="indefinite"/></circle>
   </g>
-  <text class="label" x="755" y="160">Full-Stack</text>
+  <text class="label" x="755" y="160">gestureboard</text>
   <g transform="translate(755,210)">
     <circle class="ring" r="7" style="animation-delay:1.2s"/>
     <circle r="16" fill="none" stroke="#fff3b0" stroke-opacity="0.35" stroke-dasharray="3 5">
@@ -57,7 +57,7 @@
     </g>
     <circle class="node" r="7"><animate attributeName="r" values="7;8.5;7" dur="2.5s" begin="1.2s" repeatCount="indefinite"/></circle>
   </g>
-  <text class="label" x="755" y="240">scent-discovery</text>
+  <text class="label" x="755" y="240">Full-Stack</text>
   <g transform="translate(576,267)">
     <circle class="ring" r="7" style="animation-delay:1.7999999999999998s"/>
     <circle r="16" fill="none" stroke="#fff3b0" stroke-opacity="0.35" stroke-dasharray="3 5">
@@ -68,7 +68,7 @@
     </g>
     <circle class="node" r="7"><animate attributeName="r" values="7;8.5;7" dur="2.5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle>
   </g>
-  <text class="label" x="576" y="297">signalhacker</text>
+  <text class="label" x="576" y="297">scent-discovery</text>
   <g transform="translate(324,267)">
     <circle class="ring" r="7" style="animation-delay:2.4s"/>
     <circle r="16" fill="none" stroke="#fff3b0" stroke-opacity="0.35" stroke-dasharray="3 5">
@@ -79,7 +79,7 @@
     </g>
     <circle class="node" r="7"><animate attributeName="r" values="7;8.5;7" dur="2.5s" begin="2.4s" repeatCount="indefinite"/></circle>
   </g>
-  <text class="label" x="324" y="297">tennessee-whisk…</text>
+  <text class="label" x="324" y="297">signalhacker</text>
   <g transform="translate(145,210)">
     <circle class="ring" r="7" style="animation-delay:3.0s"/>
     <circle r="16" fill="none" stroke="#fff3b0" stroke-opacity="0.35" stroke-dasharray="3 5">
@@ -90,7 +90,7 @@
     </g>
     <circle class="node" r="7"><animate attributeName="r" values="7;8.5;7" dur="2.5s" begin="3.0s" repeatCount="indefinite"/></circle>
   </g>
-  <text class="label" x="145" y="240">hehe-chat</text>
+  <text class="label" x="145" y="240">tennessee-whisk…</text>
   <g transform="translate(145,130)">
     <circle class="ring" r="7" style="animation-delay:3.5999999999999996s"/>
     <circle r="16" fill="none" stroke="#fff3b0" stroke-opacity="0.35" stroke-dasharray="3 5">
@@ -101,7 +101,7 @@
     </g>
     <circle class="node" r="7"><animate attributeName="r" values="7;8.5;7" dur="2.5s" begin="3.5999999999999996s" repeatCount="indefinite"/></circle>
   </g>
-  <text class="label" x="145" y="160">replog-api</text>
+  <text class="label" x="145" y="160">hehe-chat</text>
   <g transform="translate(324,73)">
     <circle class="ring" r="7" style="animation-delay:4.2s"/>
     <circle r="16" fill="none" stroke="#fff3b0" stroke-opacity="0.35" stroke-dasharray="3 5">
@@ -112,7 +112,7 @@
     </g>
     <circle class="node" r="7"><animate attributeName="r" values="7;8.5;7" dur="2.5s" begin="4.2s" repeatCount="indefinite"/></circle>
   </g>
-  <text class="label" x="324" y="103">studymate_AI</text>
+  <text class="label" x="324" y="103">replog-api</text>
 
   <circle class="glow" cx="450" cy="170" r="95" fill="url(#glow)"/>
   <circle class="ring" cx="450" cy="170" r="42"/>
